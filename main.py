@@ -35,6 +35,10 @@ class RegisterRequest(BaseModel):
     name: str = Field(min_length=2, max_length=100)
     email: str
     password: str = Field(min_length=8)
+class CreateRiderRequest(BaseModel):
+    name: str = Field(min_length=2, max_length=100)
+    email: str
+    password: str = Field(min_length=8)
 
 class LoginRequest(BaseModel):
     email: str
@@ -822,3 +826,5 @@ def assign_rider(
         "order_id": order_id,
         "rider_id": request.rider_id
     }
+    
+   
